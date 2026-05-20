@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Principal</title>
+    <script src="js/utilidades.js"></script>
+    <link rel="stylesheet" href="css/estilos.css">
+    <meta name="description" content="Pagina Principal">
+    <meta name="author" content="Daniel Ortega Polo">
+
+</head>
+
+<body>
+
+    <script>
+        let div = createElement("div")
+        let divCenter = createElement("div")
+        let navLeft = createElement("nav")
+        let navRight = createElement("nav")
+        let navMiddle = createElement("nav")
+
+        h1 = createText("h1", "Pagina Principal")
+        h1.classList.add("centrar")
+        div.appendChild(h1)
+
+        img = createImg('recursos/tanjiro.jpg', "Tanjiro")
+        img.classList.add("ima")
+        h2 = createText("h2", "Ejercicio #1")
+         navLeft.appendChild(img)
+        navLeft.appendChild(h2)
+        navLeft.classList.add("act", "trans", 'tar', 'ims')
+
+        img = createImg('recursos/akaza.jpg', "Akaza")
+        img.classList.add("ima")
+        h2 = createText("h2", "Ejercicio #3")
+        navRight.appendChild(img)
+        navRight.appendChild(h2)
+        navRight.classList.add("act", 'trans', 'tar', 'ims')
+
+        img = createImg('recursos/purpura.jpg', "Akame ga kill")
+        img.classList.add("ima")
+        h2 = createText("h2", "Ejercicio #2")
+        navMiddle.appendChild(img)
+        navMiddle.appendChild(h2)
+        navMiddle.classList.add("act", 'trans', 'tar', 'ims')
+
+        div.classList.add("fafa")
+
+        redirect(navLeft, "html/ejercicio1.html")
+        redirect(navMiddle, "html/ejercicio2.html")
+        redirect(navRight, "html/ejercicio3.html")
+
+        createContainer(navLeft, divCenter)
+        createContainer(navMiddle, divCenter)
+        createContainer(navRight, divCenter)
+        divCenter.classList.add("centro", "flex")
+        addElement(div)
+        addElement(divCenter)
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos tablas # 3</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../js/utilidades.js"></script>
+    <meta name="description" content="Ejemplo tablas # 3">
+    <meta name="author" content="Daniel Ortega Polo">
+</head>
+
+<body>
+  
+
+    <script>
+        menu = createElement("div")
+        navLeft = createElement("nav")
+        navRight = createElement("nav")
+        div = createElement("div")
+        divCenter = createElement("div")
+        divLeft = createElement("div")
+        divRight = createElement("div")
+        divAbove = createElement("div")
+        divMiddle = createElement("div")
+        divBelow = createElement("div")
+        navRh = createElement("nav")
+        navIh = createElement("nav")
+        navI = createElement("nav")
+        navC = createElement("nav")
+        navR = createElement("nav")
+        navSf = createElement("nav")
+        navF = createElement("nav")
+        div.classList.add("conteiner")
+        menu.classList.add("conteiner", "menu")
+
+        links = ["Home |", "Support |", "Settings |", "About us |", "Services |", "blog"]
+        for (const link of links) {
+            a = createLink("#", link)
+            createContainer(a, menu)
+        }
+        addElement(menu)
+
+        divLeft.classList.add("nearside")
+        divCenter.classList.add("center", "marg")
+        divRight.classList.add("right")
+
+        divLeft.appendChild(createText("h3", "Group Name"))
+        img = createImg('../recursos/akaza.jpg', "Akaza")
+        img.classList.add("ing")
+        divLeft.appendChild(img)
+        p = createText("p", "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo optio repellendus ratione neque rerum eveniet veritatis aut autem voluptatum recusandae. Deserunt delectus quam voluptate, accusamus assumenda dignissimos temporibus vel. Voluptas?")
+        p2 = createText("p", "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo optio repellendus ratione neque rerum eveniet veritatis aut autem voluptatum recusandae. Deserunt delectus quam voluptate, accusamus assumenda dignissimos temporibus vel. Voluptas?")
+        p3 = createText("p", "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo optio repellendus ratione neque rerum eveniet veritatis aut autem voluptatum recusandae. Deserunt delectus quam voluptate, accusamus assumenda dignissimos temporibus vel. Voluptas?")
+        divLeft.appendChild(p)
+        divLeft.appendChild(p2)
+        divLeft.appendChild(p3)
+
+        divAbove.classList.add('conteiner')
+        img = createImg('../recursos/bleach 2.jpg', "Bleach 2")
+        img.classList.add("ima")
+        navLeft.appendChild(img)
+        navLeft.classList.add('tamaño')
+        img = createImg('../recursos/bleach.jpg', "Bleach")
+        img.classList.add("ih")
+        navRight.appendChild(img)
+        navRight.classList.add("mar", 'tamaño')
+
+        img = createImg('../recursos/jujutsu 3.jpeg', "Jujutsu kaisen")
+        img.classList.add("ima")
+        divMiddle.appendChild(img)
+        p = createText("p", "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo optio repellendus ratione neque rerum eveniet veritatis aut autem voluptatum recusandae. Deserunt delectus quam voluptate, accusamus assumenda dignissimos temporibus vel. Voluptas?")
+        divMiddle.appendChild(p)
+
+        divBelow.classList.add('conteiner')
+        img = createImg('../recursos/jujutsu 4.jpg', "Jujutsu Kaisen")
+        img.classList.add("gif")
+        navIh.appendChild(img)
+        navIh.classList.add('tamaño')
+        img = createImg('../recursos/purpura.jpg', "Purpura")
+        img.classList.add("gif")
+        navRh.appendChild(img)
+        navRh.classList.add('mar', 'tamaño')
+
+        divRight.classList.add("right")
+        img = createImg('../recursos/hxh.png', "HXH Slayer")
+        img.classList.add("tama")
+        navI.appendChild(img)
+        navI.classList.add("ih")
+        img = createImg('../recursos/tanjiro.jpg', "Tanjiro")
+        img.classList.add("tama")
+        navC.appendChild(img)
+        navC.classList.add("ih")
+        img = createImg('../recursos/tanjiro1.jpg', "Tanjiro")
+        img.classList.add("tama")
+        navR.appendChild(img)
+        navR.classList.add("ih")
+        img = createImg('../recursos/toji.jpg', "Toji")
+        img.classList.add("tama")
+        navSf.appendChild(img)
+        navSf.classList.add("ih")
+        img = createImg('../recursos/zoro.jpg', "Zoro  ")
+        img.classList.add("tama")
+        navF.appendChild(img)
+        navF.classList.add("ih")
+
+
+        createContainer(navLeft, divAbove)
+        createContainer(navRight, divAbove)
+        createContainer(divAbove, divCenter)
+        createContainer(divMiddle, divCenter)
+        createContainer(navIh, divBelow)
+        createContainer(navRh, divBelow)
+        createContainer(divBelow, divCenter)
+        createContainer(navI, divRight)
+        createContainer(navC, divRight)
+        createContainer(navR, divRight)
+        createContainer(navSf, divRight)
+        createContainer(navF, divRight)
+        createContainer(divLeft, div)
+        createContainer(divCenter, div)
+        createContainer(divRight, div)
+        
+
+        addElement(div)
+
+         a = createLink("../index.html", "Menú principal")
+          addElement(a)
+    </script>
+
+</body>
+
+</html>

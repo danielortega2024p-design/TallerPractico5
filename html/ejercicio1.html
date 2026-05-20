@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos tablas # 1</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../js/utilidades.js"></script>
+    <meta name="description" content="Ejemplo tablas # 1">
+    <meta name="author" content="Daniel Ortega Polo">
+
+</head>
+<body>
+
+    <script> h2 = createText("h2", 'Horario del Evento (3 Días)')
+        h2.classList.add("centrar");
+        addElement(h2)
+
+        td = createElement("td")
+        tr = createElement("tr")
+        table = createElement("table")
+
+        hours = ["Día", "8:00 - 9:00", "9:00 - 10:00", "10:00 - 11:00", "11:00 - 12:00", "12:00 - 13:00", "13:00 - 14:00", "14:00 - 15:00"]
+        for (const hour of hours) {
+            th = createText("th", hour)
+            tr.appendChild(th)
+        }
+        table.appendChild(tr)
+        tr = createElement("tr")
+        tr.appendChild(createCell('th', 'lunes', 2))
+        tr.appendChild(createCell('td', "Sesión de Apertura", 1, 2))
+        tr.appendChild(createCell('td', 'descanso', 1))
+        tr.appendChild(createCell('td', "Charla Técnica A", 1, 2))
+        tr.appendChild(createCell('td', "Almuerzo", 2, 1))
+        tr.appendChild(createCell('td', "Taller Práctico",))
+        table.appendChild(tr)
+        tr = createElement("tr")
+        tr.appendChild(createCell('td', 'Panel de Discusión', 1, 2))
+        tr.appendChild(createCell('td', "Networking", 1))
+        tr.appendChild(createCell('td', "Charla Técnica B", 1, 2))
+        tr.appendChild(createCell('td', "",))
+        table.appendChild(tr)
+        tr = createElement("tr")
+        tr.appendChild(createCell('th', 'martes', 3))
+        tr.appendChild(createCell('td', "Registro", 1))
+        tr.appendChild(createCell('td', 'Keynote', 1, 2))
+        tr.appendChild(createCell('td', 'descanso', 1))
+        tr.appendChild(createCell('td', "Charla Técnica C", 1, 2))
+        tr.appendChild(createCell('td', "Mesa Redonda", 1))
+        table.appendChild(tr)
+        tr = createElement("tr")
+        tr.appendChild(createCell('td', "Taller Avanzado", 1, 2))
+        tr.appendChild(createCell('td', 'Keynote', 2))
+        tr.appendChild(createCell('td', 'Charla Técnica D', 2, 2))
+        tr.appendChild(createCell('td', "Exhibición", 2, 2))
+        table.appendChild(tr)
+        tr = createElement("tr")
+        tr.appendChild(createCell('td', "Charla Técnica E", 1, 2))
+        table.appendChild(tr)
+        tr = createElement("tr")
+        tr.appendChild(createCell('th', 'miércoles', 3))
+        tr.appendChild(createCell('td', "Desayuno de Negocios", 3, 2))
+        tr.appendChild(createCell('td', "Descanso", 1))
+        tr.appendChild(createCell('td', "Charla Técnica F", 1, 2))
+        tr.appendChild(createCell('td', "Almuerzo", 3, 1))
+        tr.appendChild(createCell('td', "Conferencia de Cierre", 1))
+        table.appendChild(tr)
+        tr = createElement("tr")
+        tr.appendChild(createCell('td', "Panel de Discusión", 1))
+        tr.appendChild(createCell('td', "Taller Final", 2,2))
+        tr.appendChild(createCell('td', "Networking", 1))
+        table.appendChild(tr)
+        tr = createElement("tr")
+        tr.appendChild(createCell('td', "Entrega de Premios", 1))
+        tr.appendChild(createCell('td', "",))
+        table.appendChild(tr)
+
+        a = createLink("../index.html", "Menú principal ")
+
+        addElement(table)
+        addElement(a)</script>
+    
+</body>
+</html>

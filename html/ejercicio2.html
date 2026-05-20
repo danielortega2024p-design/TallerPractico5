@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos tablas # 2</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../js/utilidades.js"></script>
+    <meta name="description" content="Ejemplo tablas # 2">
+    <meta name="author" content="Daniel Ortega Polo">
+
+</head>
+<body>
+    
+
+    <script>
+
+        a = createLink("../index.html", "Menú principal")
+        addElement(a)
+        h2 = createText("h2", 'Productos y Especificaciones')
+        h2.classList.add("centrar");
+        addElement(h2)
+
+        tr = createElement("tr")
+        td = createElement("td")
+        table = createElement("table")
+
+        productos = ["Producto", 'Imagen', 'Descripción', 'Características', 'Especificaciones']
+        for (const producto of productos) {
+            th = createText("th", producto)
+            tr.appendChild(th)
+        }
+        table.appendChild(tr)
+
+        productos = [
+            {
+                nombre: "Smartphone X",
+                img: "../recursos/infinix.png",
+                descripcion: "El Smartphone X es un dispositivo de alta gama que ofrece lo último en tecnología móvil.",
+                detalles: [
+                    "Procesador de última generación",
+                    "Pantalla OLED de 6.5 pulgadas",
+                    "Batería de larga duración"
+                ],
+                caracteristicas: [
+                    "Cámara de 108 MP",
+                    "Reconocimiento facial",
+                    "Resistencia al agua y polvo"
+                ],
+                especificaciones: {
+                    RAM: "8 GB",
+                    Almacenamiento: "256 GB",
+                    SO: "Android 11"
+                }
+            },
+            {
+                nombre: "Laptop Pro",
+                img: "../recursos/rog.png",
+                descripcion: "La Laptop Pro es perfecta para profesionales que necesitan un equipo potente y portátil.",
+                detalles: [
+                    "Procesador Intel Core i7",
+                    "16 GB de RAM",
+                    "SSD de 512 GB"
+                ],
+                caracteristicas: [
+                    "Pantalla 4K UHD",
+                    "Teclado retroiluminado",
+                    "Batería de 10 horas"
+                ],
+                especificaciones: {
+                    SSD: "512 GB",
+                    Peso: "1.5 kg",
+                    Duración: "10 horas"
+                }
+            },
+            {
+                nombre: "Tablet Z",
+                img: "../recursos/ipad.png",
+                descripcion: "La Tablet Z es ideal para entretenimiento y productividad en movimiento.",
+                detalles: [
+                    "Pantalla de 10 pulgadas",
+                    "4 GB de RAM",
+                    "Almacenamiento de 64 GB"
+                ],
+                caracteristicas: [
+                    "Compatible con stylus",
+                    "Batería de 12 horas",
+                    "Conectividad LTE"
+                ],
+                especificaciones: {
+                    RAM: "4 GB",
+                    Peso: "500 g",
+                    Conectividad:   "LTE, Wi-Fi"
+                }
+            }
+        
+        ];
+        productos.forEach(producto => {
+
+            let tr = createElement("tr");
+
+            // Producto
+            tr.appendChild(createText("td", producto.nombre));
+
+            // Imagen
+            let tdImg = createElement("td");
+            tdImg.appendChild(createImg(producto.img, producto.nombre));
+            tr.appendChild(tdImg);
+
+            // Descripción
+            let tdDescripcion = createElement("td");
+
+            tdDescripcion.appendChild(
+                createText("p", producto.descripcion)
+            );
+
+            let ul = createElement("ul");
+
+            producto.detalles.forEach(item => {
+                let li = createText("li", item);
+                ul.appendChild(li);
+            });
+
+            tdDescripcion.appendChild(ul);
+            tr.appendChild(tdDescripcion);
+
+            // Características
+            let tdCaracteristicas = createElement("td");
+
+            let ol = createElement("ol");
+
+            producto.caracteristicas.forEach(item => {
+                ol.appendChild(
+                    createText("li", item)
+                );
+            });
+
+            tdCaracteristicas.appendChild(ol);
+            tr.appendChild(tdCaracteristicas);
+
+            // Especificaciones
+            let tdEspecificaciones = createElement("td");
+
+            for (let key in producto.especificaciones) {
+
+                let p = createText(
+                    "p",
+                    key + ": " + producto.especificaciones[key]
+                );
+
+                tdEspecificaciones.appendChild(p);
+            }
+
+            tr.appendChild(tdEspecificaciones);
+
+            table.appendChild(tr);
+
+        });
+
+        
+
+        addElement(table);
+        
+
+    </script>
+    
+</body>
+</html>
